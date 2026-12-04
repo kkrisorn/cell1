@@ -1,0 +1,79 @@
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics</title>
+    <style>
+        body {
+            background-color: pink;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 3em;
+        }
+        .shops-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .shop-item {
+            text-align: center;
+        }
+        .shop-item img {
+            width: 300px;
+            height: 200px;
+            object-fit: contain;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .shop-item a {
+            font-size: 1.2em;
+            color: #333;
+            font-weight: bold;
+        }
+        hr {
+            width: 100%;
+            border: 1px solid #333;
+        }
+        footer {
+            text-align: right;
+            font-style: italic;
+            font-family: monospace;
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Online Shopping &amp; Basics ★</h1>
+
+    <div class="shops-container">
+        <div class="shop-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+            <a href="https://www.amazon.com" target="_blank">Visit Amazon</a>
+        </div>
+
+        <div class="shop-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Shopee.svg" alt="Shopee">
+            <a href="https://shopee.co.th" target="_blank">Visit Shopee</a>
+        </div>
+    </div>
+
+    <hr>
+
+    <footer>
+        &copy; kkrisorn 2026
+    </footer>
+</body>
+</html>
